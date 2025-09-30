@@ -1,0 +1,3 @@
+# Introducción
+
+Resolver integrales de manera computacional para obtener soluciones numéricas, implica, en algunos casos, aproximar elementos continuos de manera discreta. Un método para lograr esto es la Cuadratura Gaussiana. Este método matemático aproxima la integral de una función continua mediante polinomios de orden finito $N$ y pesos. Esto permite obtener buenas aproximaciones, e incluso resultados exactos si el integrando es un polinomio de grado $2N-1$. Específicamente, para resolver este problema se implementará el método de Cuadratura Gaussiana con polinomios de Legendre, llamado también el método Gauss-Legendre.
